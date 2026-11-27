@@ -1,5 +1,5 @@
 """
-AI Project Orchestration Tower · Ripe Operations Centre Launch (fictional)
+AI Project Orchestration Tower · Ripe Ops · New Operations Centre Launch (fictional)
 Separate board built on the same engine as the Meridian Digital board.
 
 All data in this app is fictional. Risk scoring is a transparent, rule-based
@@ -15,7 +15,7 @@ import plotly.graph_objects as go
 import streamlit as st
 
 st.set_page_config(
-    page_title="Orchestration Tower · Ripe Ops Centre",
+    page_title="Orchestration Tower · Ripe Ops",
     page_icon="🎯",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -748,7 +748,7 @@ with header_slot:
       <div class="tw-brand">
         <div class="tw-logo"><span></span></div>
         <div>
-          <div class="tw-eyebrow">Ripe · Operations Centre Launch</div>
+          <div class="tw-eyebrow">Ripe Ops · Operations Centre Launch</div>
           <div class="tw-title">AI Project Orchestration Tower</div>
         </div>
       </div>
@@ -771,7 +771,7 @@ scope_label = "Full launch programme" if selected == "All Workstreams" else sele
 with st.sidebar:
     st.markdown("### About this prototype")
     st.markdown(
-        "All workstreams, people and dates are **fictional** (Ripe, new operations centre).\n\n"
+        "All workstreams, people and dates are **fictional** (Ripe Ops, new operations centre).\n\n"
         "**Risk scoring is rule-based, not machine learning.** For each open task:\n"
         "1. **High** — task is Delayed, or its direct dependency is Delayed\n"
         "2. **Medium** — a business decision is required\n"
@@ -1644,7 +1644,7 @@ with tab_brief:
     <div class="brief">
       <div class="mast">
         <div>
-          <div class="org">Ripe · Launch Programme Office</div>
+          <div class="org">Ripe Ops · Launch Programme Office</div>
           <div class="h">Daily Executive Brief</div>
         </div>
         <div class="d">{review_date.strftime('%A %d %B %Y')}<br>Scope: {esc(scope_label)}<br>{esc(sim_cfg['label'])}</div>
@@ -1672,7 +1672,7 @@ with tab_brief:
     # plain-text export for email / Slack
     md = [
         f"# Daily Executive Brief — {review_date.strftime('%d %b %Y')}",
-        f"Ripe Operations Centre · Scope: {scope_label} · {sim_cfg['label']} (fictional data)",
+        f"Ripe Ops · Scope: {scope_label} · {sim_cfg['label']} (fictional data)",
         "",
         headline,
         "",
@@ -1756,7 +1756,7 @@ with tab_register:
 
 render_html(f"""
 <div class="tw-footer">
-  <span>AI Project Orchestration Tower · Ripe Ops Centre board</span>
-  <span>Fictional Ripe data · {esc(sim_cfg['label'])} · Risk scores are rule-based heuristics, not machine learning</span>
+  <span>AI Project Orchestration Tower · Ripe Ops board</span>
+  <span>Fictional Ripe Ops data · {esc(sim_cfg['label'])} · Risk scores are rule-based heuristics, not machine learning</span>
 </div>
 """)
